@@ -1,6 +1,6 @@
 # Time-ish
 
-**The Inaccurate Time Service** · XTeink X4 Pro  XTeink X4 Classic · v1.0.3 · Oleg16RUS
+**The Inaccurate Time Service** · XTeink X4 Pro · XTeink X4 Pro · v1.0.3 · Oleg16RUS
 
 [Русская версия](README.ru.md) · [Download from GitHub Releases](https://github.com/Oleg16RUS/Time-ish/releases/latest)
 
