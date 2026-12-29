@@ -1,0 +1,17 @@
+from device import start,verify,Path,art
+Path('shots').mkdir(exist_ok=True)
+for i in range(8):
+ e=start(13,16)
+ e.tap(140,292);e.tap(150,113+78*i);verify(e)
+ e.save_shot(f'shots/main{i}.png')
+ e.tap(200,130);verify(e)
+ e.save_shot(f'shots/step{i}.png')
+ e.tap(90,749);e.tap(115,298);verify(e)
+ e.save_shot(f'shots/lang{i}.png')
+ e.tap(85,748)
+ e.lock()
+ art(e,4)
+ e.save_shot(f'shots/stampA{i}.png')
+ e.wait(14*60*1000)
+ art(e,4)
+ e.save_shot(f'shots/stampB{i}.png')

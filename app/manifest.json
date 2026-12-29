@@ -1,0 +1,1 @@
+{"app_id":"timeish","display_name":"Time-ish","version":"1.0.3","author":"Oleg16RUS","description":"Sloth speaking clock • 8 languages","api":"2.33","entry":"index.lua","permissions":[],"display":{"orientation":"portrait"},"lockscreen":{"enabled":true,"entry":"lockscreen.lua","interval_sec":60,"net":false}}
