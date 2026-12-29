@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "app_id": "timeish",
+      "name": "Time-ish",
+      "version": "1.0.3",
+      "description": "A sleepy sloth tells the time in words on your lock screen. Enjoy eight daily scenes, new captions every half hour, eight languages and updates every 1, 5 or 10 minutes.",
+      "devices": [
+        "X4 Pro",
+        "X4 Classic"
+      ],
+      "category": "daily",
+      "package": "https://github.com/Oleg16RUS/Time-ish/releases/latest/download/Time-ish-1.0.3.xtapp",
+      "icon": "app/icon.png",
+      "screenshots": [
+        "docs/screenshots/en-0830.png",
+        "docs/screenshots/en-1045.png",
+        "docs/screenshots/en-1315.png",
+        "docs/screenshots/en-2215.png",
+        "docs/screenshots/en-0105.png",
+        "docs/screenshots/en-settings.png"
+      ],
+      "homepage": "https://github.com/Oleg16RUS/Time-ish",
+      "license": "MIT"
+    }
+  ]
+}
