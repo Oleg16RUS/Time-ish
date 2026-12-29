@@ -11,7 +11,7 @@
         "X4 Classic"
       ],
       "category": "daily",
-      "package": "https://github.com/Oleg16RUS/Time-ish/releases/latest/download/Time-ish-1.0.3.xtapp",
+      "package": "https://github.com/Oleg16RUS/Time-ish/releases/download/v1.0.3/Time-ish-1.0.3.xtapp",
       "icon": "app/icon.png",
       "screenshots": [
         "docs/screenshots/en-0830.png",
