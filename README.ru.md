@@ -1,6 +1,6 @@
 # Time-ish
 
-**Служба неточного времени** · XTeink X4 Pro · v1.0.3 · Oleg16RUS
+**Служба неточного времени** · XTeink X4 Pro · XTeink X4 Classic · v1.0.3 · Oleg16RUS
 
 [English](README.md) · [Скачать из GitHub Releases](https://github.com/Oleg16RUS/Time-ish/releases/latest)
 
